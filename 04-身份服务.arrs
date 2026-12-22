@@ -1,0 +1,39 @@
+# 由小火箭 v30 规则转换，原策略组：身份服务（手动）
+name = 身份服务
+routing = 0
+
+2, copilot.microsoft.com
+2, copilot.cloud.microsoft
+2, m365.cloud.microsoft
+2, designer.microsoft.com
+2, create.microsoft.com
+2, bing.com
+2, microsoft.com
+2, microsoftonline.com
+2, microsoft365.com
+2, microsoftazuread-sso.com
+2, office.com
+2, office365.com
+2, office.net
+2, outlook.com
+2, hotmail.com
+2, live.com
+2, live.net
+2, msn.com
+2, passport.net
+2, msftauth.net
+2, msauth.net
+2, msftauthimages.net
+2, sharepoint.com
+2, onedrive.com
+2, 1drv.ms
+2, windows.com
+2, msauthimages.net
+2, music.apple.com
+2, tv.apple.com
+2, news.apple.com
+2, fitness.apple.com
+2, podcasts.apple.com
+2, apps.apple.com
+2, itunes.apple.com
+2, books.apple.com

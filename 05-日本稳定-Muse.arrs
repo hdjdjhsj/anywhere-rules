@@ -1,0 +1,23 @@
+# 由小火箭 v30 规则转换，原策略组：日本稳定（手动）
+name = 日本稳定-Muse
+routing = 0
+
+2, muse.ai
+3, museai
+2, meta.com
+2, meta.ai
+2, meta.net
+2, facebook.com
+2, facebook.net
+2, fbcdn.net
+2, fb.com
+2, fbsbx.com
+2, m.me
+2, messenger.com
+2, instagram.com
+2, cdninstagram.com
+2, threads.net
+2, threads.com
+2, whatsapp.com
+2, whatsapp.net
+2, wa.me

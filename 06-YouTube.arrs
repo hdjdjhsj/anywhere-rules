@@ -1,0 +1,11 @@
+# 由小火箭 v30 规则转换，原策略组：YouTube视频（自动）
+name = YouTube
+routing = 0
+
+2, googlevideo.com
+2, ytimg.com
+2, ggpht.com
+2, twitch.tv
+2, ttvnw.net
+2, twitchcdn.net
+2, live-video.net
