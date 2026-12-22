@@ -48,3 +48,22 @@ name = Doua去弹窗
 hostname = puata.info
 0, 0, (?i)/(ad|ads|advert|popup|banner|splash|promotion|gg|guanggao)(/|_|-|\?|$), 2, {}
 0, 0, (?i)(ad|popup|banner|splash)_(config|info|list|data), 2, {}
+
+[MITM]
+# 酷安：移植自小火箭 v30 URL Rewrite
+name = 酷安去广告
+hostname = api.coolapk.com, api2.coolapk.com
+0, 0, ^https://api2?\.coolapk\.com/v6/(ad|splash|advert)/, 2, {}
+
+[MITM]
+# 识货：移植自小火箭 v30 URL Rewrite
+name = 识货去广告
+hostname = static.shihuocdn.cn, statichf.shihuocdn.cn, sh-gateway.shihuo.cn, sh-gateway.shihuocdn.cn
+0, 0, ^https://static(hf)?\.shihuocdn\.cn/.*/(splash|ad|advert)(/|\?|$), 2, {}
+0, 0, ^https://sh-gateway\.shihuo(cdn)?\.cn/.*/(splash|ad|advert|launch)(/|\?|$), 2, {}
+
+[MITM]
+# Doua 广告素材图：移植小火箭通用广告图拦截（限定在其 API 与片源 CDN 域名内）
+name = Doua广告素材拦截
+hostname = puata.info, ssscdn.com
+0, 0, (?i)/(splash|ad|advert|launch|interstitial|pop)[\/_.-].*\.(jpg|jpeg|png|webp|mp4)(\?.*)?$, 3
