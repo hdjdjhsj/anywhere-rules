@@ -871,7 +871,6 @@ routing = 2
 2, stat.y.qq.com
 2, static-s.iqiyi.com
 2, static.ads-twitter.com
-2, statichf.shihuocdn.cn
 2, statics.woozooo.com
 2, stats.wp.com
 2, statsigapi.net
@@ -1094,7 +1093,7 @@ routing = 2
 [MITM]
 # 用户小火箭模块移植：大厂 App 开屏接口拦截
 name = 开屏广告拦截
-hostname = amap.com, api.zhihu.com, app.bilibili.com, api.bilibili.com, api.weibo.cn, edith.xiaohongshu.com, c.tieba.baidu.com, tb3.bdstatic.com, interface.music.163.com, tencentmusic.com, kugou.com
+hostname = m5.amap.com, api.zhihu.com, app.bilibili.com, api.bilibili.com, api.weibo.cn, edith.xiaohongshu.com, c.tieba.baidu.com, tb3.bdstatic.com, interface.music.163.com, tencentmusic.com, kugou.com
 0, 0, ^https://m5\.amap\.com/ws/aos/alimama/splash_screen, 2, {}
 0, 0, ^https://[^/]*\.amap\.com/ws/faas/amap-navigation/main-page-splash, 2, {}
 0, 0, ^https://[^/]*\.amap\.com/ws/valueadded/splashscreen/, 2, {}
