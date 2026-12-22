@@ -1110,3 +1110,45 @@ hostname = amap.com, api.zhihu.com, app.bilibili.com, api.bilibili.com, api.weib
 0, 0, ^https://[^/]*\.tencentmusic\.com/.*/(splash|ad)/, 2, {}
 0, 0, ^https://tme\.ad\.tencentmusic\.com, 2, {}
 0, 0, ^https://(ads\.service|splash|adserviceretry)\.kugou\.com/, 2, {}
+
+[Routing]
+# 2026-12-23 小火箭日志解析补充：实际被拦截的广告/埋点域名
+name = 日志解析补充拒绝
+routing = 2
+2, pangolin-sdk-toutiao1.com
+2, ulogs.umeng.com
+2, ulogs.umengcloud.com
+2, cnlogs.umeng.com
+2, cnlogs.umengcloud.com
+2, errlog.umeng.com
+2, errnewlog.umeng.com
+2, resolve.umeng.com
+2, utoken.umeng.com
+2, aaid.umeng.com
+2, shihuo-new.log.shihuocdn.cn
+2, shihuo.log.shihuocdn.cn
+2, h-adashx.ut.taobao.com
+2, h-adashx4bc.ut.taobao.com
+2, adashxgc.ut.taobao.com
+2, adashbc.ut.taobao.com
+2, adashx.m.taobao.com
+2, baichuan-sdk.alicdn.com
+2, img-x.jd.com
+2, blackhole.m.jd.com
+2, cltm.jd.com
+2, policy.jd.com
+2, mars.jd.com
+2, sdkfp.jd.com
+2, anti-sdk-report.m.jd.com
+2, ali-stats.jpush.cn
+2, gd-stats.jpush.cn
+2, status-ipv6.jpush.cn
+2, sdk.verification.jiguang.cn
+2, access1.tpns.tencent.com
+2, ios.bugly.qq.com
+2, klink.volceapplog.com
+2, toblog.volceapplog.com
+2, api-adservices.apple.com
+2, ca.iadsdk.apple.com
+2, mum.alibabachengdun.com
+2, xg.pinduoduo.com
