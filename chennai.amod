@@ -743,6 +743,11 @@ routing = 0
 name = 直连
 routing = 1
 
+2, sdk.e.qq.com
+2, sdkquic.e.qq.com
+2, gromore.pangolin-sdk-toutiao.com
+2, api-access.pangolin-sdk-toutiao.com
+2, log-api.pangolin-sdk-toutiao.com
 2, toter.me
 0, 192.168.0.0/16
 0, 10.0.0.0/8
