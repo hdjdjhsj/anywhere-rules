@@ -1,0 +1,21 @@
+[Module]
+name = Chennai 节点巡检
+description = 主力节点探针规则集：在 Anywhere 里分别为每个探针集指定要巡检的节点，打开对应探针页即可测延迟与出口
+
+[Routing]
+# 探针集1：指定东京直连节点后，访问 ip.sb / speedtest 看出口与延迟
+name = 探针-东京
+2, ip.sb
+2, api.ip.sb
+
+[Routing]
+# 探针集2：指定纽约原生节点
+name = 探针-纽约
+2, ipinfo.io
+2, api.ipify.org
+
+[Routing]
+# 探针集3：指定香港节点
+name = 探针-香港
+2, ifconfig.me
+2, api64.ipify.org
