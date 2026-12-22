@@ -1059,3 +1059,54 @@ routing = 2
 3, -ad.video.yximgs.com
 3, -ad.wtzw.com
 3, -be-pack-sign.pglstatp-toutiao.com
+
+[Routing]
+# 用户小火箭模块移植：广告联盟 SDK 阻断（穿山甲/优量汇/百度/快手/Sigmob/阿里妈妈）
+name = 广告联盟阻断
+routing = 2
+2, pangolin-sdk-toutiao.com
+2, pangolin-sdk-toutiao-b.com
+2, pglstatp-toutiao.com
+3, pangolin-sdk
+3, pglstatp
+2, byteoversea.com
+2, bytescm.com
+3, bytescm
+2, tnc3-alisc1.zijieapi.com
+2, gdt.qq.com
+2, e.qq.com
+2, ugdtimg.com
+2, mobads.baidu.com
+2, mobads-logs.baidu.com
+2, mobads-pre-config.cdn.bcebos.com
+3, mobads
+2, bgg.baidu.com
+2, dxp.baidu.com
+2, hmma.baidu.com
+2, open.e.kuaishou.com
+2, adkwai.com
+2, adukwai.com
+2, sigmob.cn
+2, sigservice.cn
+2, tanx.com
+2, optimus-ads.amap.com
+
+[MITM]
+# 用户小火箭模块移植：大厂 App 开屏接口拦截
+name = 开屏广告拦截
+hostname = amap.com, api.zhihu.com, app.bilibili.com, api.bilibili.com, api.weibo.cn, edith.xiaohongshu.com, c.tieba.baidu.com, tb3.bdstatic.com, interface.music.163.com, tencentmusic.com, kugou.com
+0, 0, ^https://m5\.amap\.com/ws/aos/alimama/splash_screen, 2, {}
+0, 0, ^https://[^/]*\.amap\.com/ws/faas/amap-navigation/main-page-splash, 2, {}
+0, 0, ^https://[^/]*\.amap\.com/ws/valueadded/splashscreen/, 2, {}
+0, 0, ^https://api\.zhihu\.com/feed/topstory/onboarding, 2, {}
+0, 0, ^https://api\.zhihu\.com/launch/welcome, 2, {}
+0, 0, ^https://api\.zhihu\.com/commercial_api/launch, 2, {}
+0, 0, ^https://app\.bilibili\.com/x/v2/splash/(show|list|event), 2, {}
+0, 0, ^https://api\.weibo\.cn/2/(open_ad|ad/splash), 2, {}
+0, 0, ^https://edith\.xiaohongshu\.com/api/sns/v\d/system_service/splash_config, 2, {}
+0, 0, ^https://c\.tieba\.baidu\.com/c/s/download/guide, 2, {}
+0, 0, ^https://tb3\.bdstatic\.com/tb/ad/, 2, {}
+0, 0, ^https://interface\.music\.163\.com/eapi/ad/, 2, {}
+0, 0, ^https://[^/]*\.tencentmusic\.com/.*/(splash|ad)/, 2, {}
+0, 0, ^https://tme\.ad\.tencentmusic\.com, 2, {}
+0, 0, ^https://(ads\.service|splash|adserviceretry)\.kugou\.com/, 2, {}
