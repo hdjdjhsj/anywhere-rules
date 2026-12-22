@@ -65,5 +65,5 @@ hostname = static.shihuocdn.cn, statichf.shihuocdn.cn, sh-gateway.shihuo.cn, sh-
 [MITM]
 # Doua 广告素材图：移植小火箭通用广告图拦截（限定在其 API 与片源 CDN 域名内）
 name = Doua广告素材拦截
-hostname = puata.info, ssscdn.com
+hostname = puata.info, ssscdn.com, pangolin-sdk-toutiao.com, pinduoduo.com
 0, 0, (?i)/(splash|ad|advert|launch|interstitial|pop)[\/_.-].*\.(jpg|jpeg|png|webp|mp4)(\?.*)?$, 3
