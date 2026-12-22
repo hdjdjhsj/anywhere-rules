@@ -1151,3 +1151,52 @@ routing = 2
 2, ca.iadsdk.apple.com
 2, mum.alibabachengdun.com
 2, xg.pinduoduo.com
+
+[Routing]
+# 京东/淘宝追踪与广告域名（日志解析+社区规则）
+name = 电商追踪拒绝
+routing = 2
+2, dg.k.jd.com
+2, dgstatic.jd.com
+2, dns.jd.com
+2, aks.jdpay.com
+2, waapdg.jd.com
+2, sh.jd.com
+2, storage.jd.com
+2, modeldownload.taobao.com
+2, orange-dc.m.taobao.com
+2, userlink.alicdn.com
+
+[MITM]
+# 京东去广告：响应清洗（开屏/弹窗/楼层广告字段）
+name = 京东去广告
+hostname = api.m.jd.com
+1, 100, ^https://api\.m\.jd\.com/, CmZ1bmN0aW9uIHByb2Nlc3MoY3R4KSB7CiAgaWYgKGN0eC5waGFzZSAhPT0gInJlc3BvbnNlIikgcmV0dXJuOwogIGxldCB0ZXh0OwogIHRyeSB7IHRleHQgPSBuZXcgVGV4dERlY29kZXIoKS5kZWNvZGUoY3R4LmJvZHkpOyB9IGNhdGNoIChlKSB7IHJldHVybjsgfQogIGxldCBkYXRhOwogIHRyeSB7IGRhdGEgPSBKU09OLnBhcnNlKHRleHQpOyB9IGNhdGNoIChlKSB7IHJldHVybjsgfQogIGNvbnN0IGJhZCA9IC9eKGFkfGFkc3xhZHZlcnR8cG9wdXB8YmFubmVyfHNwbGFzaHxwcm9tb3Rpb258Zmxvb3JBZHxhZExpc3R8YWRfbGlzdHxwb3B8Z2d8YWR2ZXJ0aXNlbWVudCkkL2k7CiAgbGV0IGNoYW5nZWQgPSBmYWxzZTsKICBmdW5jdGlvbiBjbGVhbihub2RlKSB7CiAgICBpZiAoQXJyYXkuaXNBcnJheShub2RlKSkgewogICAgICBmb3IgKGxldCBpID0gbm9kZS5sZW5ndGggLSAxOyBpID49IDA7IGktLSkgewogICAgICAgIGNvbnN0IGl0ID0gbm9kZVtpXTsKICAgICAgICBpZiAoaXQgJiYgdHlwZW9mIGl0ID09PSAib2JqZWN0IikgewogICAgICAgICAgY29uc3QgdCA9IFN0cmluZyhpdC50eXBlIHx8IGl0LmFkVHlwZSB8fCBpdC5mbG9vclR5cGUgfHwgIiIpOwogICAgICAgICAgaWYgKC9hZHxzcGxhc2h8YmFubmVyfHBvcHVwL2kudGVzdCh0KSkgeyBub2RlLnNwbGljZShpLCAxKTsgY2hhbmdlZCA9IHRydWU7IGNvbnRpbnVlOyB9CiAgICAgICAgICBjbGVhbihpdCk7CiAgICAgICAgfQogICAgICB9CiAgICB9IGVsc2UgaWYgKG5vZGUgJiYgdHlwZW9mIG5vZGUgPT09ICJvYmplY3QiKSB7CiAgICAgIGZvciAoY29uc3QgayBvZiBPYmplY3Qua2V5cyhub2RlKSkgewogICAgICAgIGlmIChiYWQudGVzdChrKSkgeyBkZWxldGUgbm9kZVtrXTsgY2hhbmdlZCA9IHRydWU7IH0KICAgICAgICBlbHNlIGNsZWFuKG5vZGVba10pOwogICAgICB9CiAgICB9CiAgfQogIGNsZWFuKGRhdGEpOwogIGlmIChjaGFuZ2VkKSBjdHguYm9keSA9IEpTT04uc3RyaW5naWZ5KGRhdGEpOwp9Cg==
+
+[MITM]
+# 淘宝去广告：最小拦截（开屏与弹窗接口，避开证书校验敏感路径）
+name = 淘宝去广告
+hostname = acs.m.taobao.com, guide-acs.m.taobao.com, gw.alicdn.com
+0, 0, (?i)/(splash|popup|banner|advert|launch)(/|_|-), 2, {}
+0, 0, (?i)(splash|popup|banner)_(config|info|data), 2, {}
+
+[MITM]
+# 抖音信息流广告：拦截广告接口路径
+name = 抖音去广告
+hostname = aweme.snssdk.com, api5-normal-m.amemv.com, api5-core-c.amemv.com
+0, 0, ^https://[^/]*/api/ad/, 2, {}
+0, 0, (?i)/aweme/v\d/(ad|splash|banner)/, 2, {}
+
+[MITM]
+# B站净化：开屏与广告卡片接口
+name = B站净化
+hostname = app.bilibili.com, api.bilibili.com
+0, 0, ^https://app\.bilibili\.com/x/v2/splash/(show|list|event), 2, {}
+0, 0, ^https://app\.bilibili\.com/x/v2/feed/index/ad, 2, {}
+
+[MITM]
+# 小红书净化：开屏与广告笔记接口
+name = 小红书净化
+hostname = edith.xiaohongshu.com, rec.xiaohongshu.com
+0, 0, ^https://edith\.xiaohongshu\.com/api/sns/v\d/system_service/splash_config, 2, {}
+0, 0, (?i)/(ad|advert|splash|popup)(/|_|-), 2, {}
