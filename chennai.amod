@@ -883,6 +883,8 @@ routing = 1
 2, mihoyo.com
 2, cn
 2, xn--fiqs8s
+2, ssscdn.com
+2, puata.info
 
 [Routing]
 # 由小火箭 v30 规则转换，原策略组：REJECT
