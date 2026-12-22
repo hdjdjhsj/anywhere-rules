@@ -1,0 +1,43 @@
+[Module]
+name = Chennai 去广告
+description = v1 2026-12-23：高德 MITM 开屏/推广拦截 + 抖音/酷安/识货广告 SDK 域名拒绝。京东/淘宝第二版。
+
+[Routing]
+# 广告 SDK 域名拒绝（抖音穿山甲/巨量引擎、优量汇等，酷安/识货同走这些 SDK）
+name = 广告SDK拒绝
+routing = 2
+3, pangolin
+2, pangle.cn
+2, pangle.io
+2, oceanengine.com
+2, oceanengine.cn
+2, ad.toutiao.com
+2, adshare.toutiao.com
+2, shoppingads.cn
+2, gdt.qq.com
+2, e.qq.com
+2, adsrv.e.qq.com
+2, extlog.snssdk.com
+2, mcs.snssdk.com
+2, sdfp.snssdk.com
+2, bds.snssdk.com
+2, volceapplog.com
+
+[MITM]
+# 高德地图：开屏/推广/营销接口拦截，返回空 JSON。接口清单参考社区公开规则（2026-12 维护版），仅拒绝不改写正常内容。
+name = 高德地图去广告
+hostname = m5.amap.com, amap-aos-info-nogw.amap.com, m5-zb.amap.com, ai.amap.com, render.amap.com
+0, 0, ^https://amap-aos-info-nogw\.amap\.com/ws/aos/alimama/splash_screen_rt, 2, {}
+0, 0, ^https://m5\.amap\.com/ws/valueadded/alimama/splash_screen, 2, {}
+0, 0, ^https://m5-zb\.amap\.com/ws/promotion-web/resource/home, 2, {}
+0, 0, ^https://ai\.amap\.com/v1/ai_rec/home_qs, 2, {}
+0, 0, ^https://ai\.amap\.com/v1/ai_rec/nav_start, 2, {}
+0, 0, ^https://m5\.amap\.com/ws/info_bff/rankingCard, 2, {}
+0, 0, ^https://m5\.amap\.com/ws/shield/search_business/process/marketingOperationStructured, 2, {}
+0, 0, ^https://render\.amap\.com/ws/render/api/data, 2, {}
+0, 0, ^https://m5\.amap\.com/ws/shield/search_poi/tips_adv, 2, {}
+0, 0, ^https://m5\.amap\.com/ws/fluorite/resource, 2, {}
+0, 0, ^https://m5\.amap\.com/ws/aos/activity/bus/sign/task, 2, {}
+0, 0, ^https://m5-zb\.amap\.com/ws/boss/transportation/diversion/resource/, 2, {}
+0, 0, ^https://m5\.amap\.com/ws/aos_public_travel/recommend_plan, 2, {}
+0, 0, ^https://m5\.amap\.com/ws/faas/amap-navigation/main-page-assets, 2, {}
