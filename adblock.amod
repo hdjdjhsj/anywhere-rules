@@ -41,3 +41,10 @@ hostname = m5.amap.com, amap-aos-info-nogw.amap.com, m5-zb.amap.com, ai.amap.com
 0, 0, ^https://m5-zb\.amap\.com/ws/boss/transportation/diversion/resource/, 2, {}
 0, 0, ^https://m5\.amap\.com/ws/aos_public_travel/recommend_plan, 2, {}
 0, 0, ^https://m5\.amap\.com/ws/faas/amap-navigation/main-page-assets, 2, {}
+
+[MITM]
+# Doua（河豚观影伪装壳）：解密其 API 域名，仅拒绝 URL 含广告字样的请求，正常接口放行。试探规则 v1。
+name = Doua去弹窗
+hostname = puata.info
+0, 0, (?i)/(ad|ads|advert|popup|banner|splash|promotion|gg|guanggao)(/|_|-|\?|$), 2, {}
+0, 0, (?i)(ad|popup|banner|splash)_(config|info|list|data), 2, {}
