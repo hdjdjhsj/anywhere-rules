@@ -1,6 +1,6 @@
 [Module]
 name = Chennai 内容净化
-description = 过滤信息流中的带货/引流/广告卡片（B站/小红书/知乎），关键词可找 Chennai 增删
+description = v2 2026-12-23：21个App信息流净化（带货/引流/广告卡片），每App独立开关；审计收窄爱奇艺/优酷/腾讯视频MITM域名，避免豁免拒绝名单
 
 [MITM]
 name = B站内容净化
@@ -29,7 +29,7 @@ hostname = aweme.snssdk.com, api5-normal-m.amemv.com
 
 [MITM]
 name = 快手内容净化
-hostname = api.kuaishouzt.com, gdfp.gifshow.com
+hostname = api.kuaishouzt.com
 1, 100, ^https://[^/]*/rest/n/feed/, CmZ1bmN0aW9uIHByb2Nlc3MoY3R4KSB7CiAgaWYgKGN0eC5waGFzZSAhPT0gInJlc3BvbnNlIikgcmV0dXJuOwogIGxldCB0ZXh0OwogIHRyeSB7IHRleHQgPSBuZXcgVGV4dERlY29kZXIoKS5kZWNvZGUoY3R4LmJvZHkpOyB9IGNhdGNoIChlKSB7IHJldHVybjsgfQogIGxldCBkYXRhOwogIHRyeSB7IGRhdGEgPSBKU09OLnBhcnNlKHRleHQpOyB9IGNhdGNoIChlKSB7IHJldHVybjsgfQogIGNvbnN0IHNwYW0gPSAvKOWKoOW+ruS/oXzliqBWfOengeiBinzlvJXmtYF85bim6LSnfOapseeql3zlsI/pu4TovaZ854K55Ye76LSt5LmwfOmZkOaXtuS8mOaDoHzmi7zljZV86L+U546wfOWIt+WNlXzlhbzogYx85pel6LWafOaciOWFpei/h+S4h3zngrnlh7vpk77mjqV85omr56CB6L+b576kKS87CiAgbGV0IGNoYW5nZWQgPSBmYWxzZTsKICBmdW5jdGlvbiBpc1NwYW1JdGVtKGl0KSB7CiAgICBpZiAoIWl0IHx8IHR5cGVvZiBpdCAhPT0gIm9iamVjdCIpIHJldHVybiBmYWxzZTsKICAgIGNvbnN0IGZpZWxkcyA9IFtpdC50aXRsZSwgaXQuZGVzYywgaXQuZGVzY3JpcHRpb24sIGl0LmNvbnRlbnQsIGl0Lm5hbWUsIGl0Lm5vdGVfdGl0bGUsIGl0LmRpc3BsYXlfdGl0bGVdOwogICAgZm9yIChjb25zdCBmIG9mIGZpZWxkcykgewogICAgICBpZiAodHlwZW9mIGYgPT09ICJzdHJpbmciICYmIHNwYW0udGVzdChmKSkgcmV0dXJuIHRydWU7CiAgICB9CiAgICBjb25zdCB0ID0gU3RyaW5nKGl0LnR5cGUgfHwgaXQuY2FyZF90eXBlIHx8IGl0LmFkVHlwZSB8fCAiIik7CiAgICBpZiAoL2FkfHNwb25zb3J8cHJvbW90aW9uL2kudGVzdCh0KSkgcmV0dXJuIHRydWU7CiAgICByZXR1cm4gZmFsc2U7CiAgfQogIGZ1bmN0aW9uIGNsZWFuKG5vZGUpIHsKICAgIGlmIChBcnJheS5pc0FycmF5KG5vZGUpKSB7CiAgICAgIGZvciAobGV0IGkgPSBub2RlLmxlbmd0aCAtIDE7IGkgPj0gMDsgaS0tKSB7CiAgICAgICAgaWYgKGlzU3BhbUl0ZW0obm9kZVtpXSkpIHsgbm9kZS5zcGxpY2UoaSwgMSk7IGNoYW5nZWQgPSB0cnVlOyB9CiAgICAgICAgZWxzZSBjbGVhbihub2RlW2ldKTsKICAgICAgfQogICAgfSBlbHNlIGlmIChub2RlICYmIHR5cGVvZiBub2RlID09PSAib2JqZWN0IikgewogICAgICBmb3IgKGNvbnN0IGsgb2YgT2JqZWN0LmtleXMobm9kZSkpIGNsZWFuKG5vZGVba10pOwogICAgfQogIH0KICBjbGVhbihkYXRhKTsKICBpZiAoY2hhbmdlZCkgY3R4LmJvZHkgPSBKU09OLnN0cmluZ2lmeShkYXRhKTsKfQo=
 
 [MITM]
@@ -54,17 +54,17 @@ hostname = api5-normal-c-lf.snssdk.com, api5-normal-lq.snssdk.com, is.snssdk.com
 
 [MITM]
 name = 腾讯视频净化
-hostname = v.qq.com, access.video.qq.com, bkvv.video.qq.com
+hostname = access.video.qq.com, bkvv.video.qq.com
 0, 0, (?i)/(splash|ad|advert|popup|banner)(/|_|-), 2, {}
 
 [MITM]
 name = 爱奇艺净化
-hostname = iqiyi.com, api.iqiyi.com, cache.video.iqiyi.com
+hostname = api.iqiyi.com, cache.video.iqiyi.com
 0, 0, (?i)/(splash|ad|advert|popup|banner)(/|_|-), 2, {}
 
 [MITM]
 name = 优酷净化
-hostname = youku.com, api.youku.com, vali.cp31.ott.cibntv.net
+hostname = api.youku.com, vali.cp31.ott.cibntv.net
 0, 0, (?i)/(splash|ad|advert|popup|banner)(/|_|-), 2, {}
 
 [MITM]

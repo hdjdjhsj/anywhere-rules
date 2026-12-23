@@ -1048,7 +1048,6 @@ routing = 2
 2, ykad-data.youku.com
 2, ykad-gateway.youku.com
 2, ytx-file.110route.cn
-2, yumao.puata.info
 2, zeus.ad.xiaomi.com
 2, zhangyuyidong.cn
 2, zhihu-web-analytics.zhihu.com
@@ -1093,7 +1092,7 @@ routing = 2
 [MITM]
 # 用户小火箭模块移植：大厂 App 开屏接口拦截
 name = 开屏广告拦截
-hostname = m5.amap.com, api.zhihu.com, app.bilibili.com, api.bilibili.com, api.weibo.cn, edith.xiaohongshu.com, c.tieba.baidu.com, tb3.bdstatic.com, interface.music.163.com, tencentmusic.com, kugou.com
+hostname = m5.amap.com, api.zhihu.com, app.bilibili.com, api.bilibili.com, api.weibo.cn, edith.xiaohongshu.com, c.tieba.baidu.com, tb3.bdstatic.com, interface.music.163.com, tme.ad.tencentmusic.com
 0, 0, ^https://m5\.amap\.com/ws/aos/alimama/splash_screen, 2, {}
 0, 0, ^https://[^/]*\.amap\.com/ws/faas/amap-navigation/main-page-splash, 2, {}
 0, 0, ^https://[^/]*\.amap\.com/ws/valueadded/splashscreen/, 2, {}
@@ -1106,9 +1105,7 @@ hostname = m5.amap.com, api.zhihu.com, app.bilibili.com, api.bilibili.com, api.w
 0, 0, ^https://c\.tieba\.baidu\.com/c/s/download/guide, 2, {}
 0, 0, ^https://tb3\.bdstatic\.com/tb/ad/, 2, {}
 0, 0, ^https://interface\.music\.163\.com/eapi/ad/, 2, {}
-0, 0, ^https://[^/]*\.tencentmusic\.com/.*/(splash|ad)/, 2, {}
 0, 0, ^https://tme\.ad\.tencentmusic\.com, 2, {}
-0, 0, ^https://(ads\.service|splash|adserviceretry)\.kugou\.com/, 2, {}
 
 [Routing]
 # 2026-12-23 小火箭日志解析补充：实际被拦截的广告/埋点域名
