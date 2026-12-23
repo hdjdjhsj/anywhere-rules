@@ -1,0 +1,6 @@
+*.conf
+*.p12
+*.pfx
+*.key
+*.pem
+.DS_Store
