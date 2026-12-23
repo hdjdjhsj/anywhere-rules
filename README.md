@@ -1,25 +1,25 @@
-# anywhere-rules
+# Chennai Anywhere 模块仓库
 
-Anywhere 代理分流规则集（.arrs），由 Chennai 代为打理，源自 Shadowrocket v30 配置转换。
+由 Chennai 代为打理的 Anywhere 远程模块，订阅刷新即同步更新。仅含域名规则与脚本，不含节点与订阅信息。
 
-## 订阅链接
+## 模块订阅
 
-在 Anywhere 里用「订阅规则集」逐个添加 raw 链接即可，刷新即同步更新。
+| 模块 | 作用 | 订阅地址 |
+| --- | --- | --- |
+| Chennai 分流规则 | 由 Shadowrocket v30 转换的 11 个分流集（AI/身份/影音/社交/直连/拒绝等） | https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/chennai.amod |
+| Chennai 去广告 | 广告 SDK 域名拒绝 + 各 App 开屏/弹窗 MITM 拦截 | https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/adblock.amod |
+| Chennai 内容净化 | 21 个 App 信息流净化（带货/引流/广告卡片） | https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/purify.amod |
+| Chennai 节点巡检 | 东京/纽约/香港三地出口探针集 | https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/health.amod |
 
-| 规则集 | 说明 |
-|---|---|
-| 01-AI服务 | AI 服务域名 |
-| 02-开发工具 | 开发工具域名 |
-| 03-身份-US | 建议固定到美国原生节点 |
-| 04-身份服务 | 建议固定到美国原生节点 |
-| 05-日本稳定-Muse | 建议固定到日本东京直连 |
-| 06-YouTube | 注意流量配额，建议锁 1080p |
-| 07-影音流媒体 | 流媒体域名 |
-| 08-社交媒体 | 社交域名 |
-| 09-通讯游戏 | 通讯与游戏域名 |
-| 10-直连 | 预设直连 |
-| 11-拒绝 | 预设拒绝 |
+## 一键添加（深链）
 
-未转换项用 Anywhere 内置能力替代：Telegram/Discord/Netflix 用内置服务集，广告用 Purify，中国直连用国家绕过（China），其余流量走默认节点。
+- 分流：`anywhere://add-module?link=https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/chennai.amod`
+- 去广告：`anywhere://add-module?link=https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/adblock.amod`
+- 净化：`anywhere://add-module?link=https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/purify.amod`
+- 巡检：`anywhere://add-module?link=https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/health.amod`
 
-仅含域名/IP 规则，不含任何节点与订阅信息。
+## 维护原则
+
+- MITM 白名单与拒绝名单永不重叠（Anywhere 对 MITM 域名豁免路由拒绝）。
+- 每 App 独立规则集与开关，失败开放（广告回来、App 不坏）。
+- 更新后在 Anywhere 内刷新对应模块即可；删掉重加可能需要重新选节点。
