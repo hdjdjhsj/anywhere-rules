@@ -881,6 +881,18 @@ routing = 1
 2, ssscdn.com
 2, puata.info
 2, clouddisk.com
+2, aliyuncs.com
+2, myqcloud.com
+2, qiniudn.com
+2, upaiyun.com
+2, bdstatic.com
+2, bilivideo.com
+2, hdslb.com
+2, douyincdn.com
+2, gifshow.com
+2, ykimg.com
+2, iqiyipic.com
+2, 126.net
 
 [Routing]
 # 由小火箭 v30 规则转换，原策略组：REJECT
@@ -893,7 +905,6 @@ routing = 2
 2, optimus-ads.amap.com
 2, logs.amap.com
 2, dualstack-logs.amap.com
-2, m5.amap.com
 2, shihuo.log.shihuocdn.cn
 2, shihuo-new.log.shihuocdn.cn
 2, ad.shihuocdn.cn
