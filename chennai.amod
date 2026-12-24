@@ -487,6 +487,13 @@ routing = 0
 2, apps.apple.com
 2, itunes.apple.com
 2, books.apple.com
+# 2026-12-24 Apple智能准入联检匹配：准入网关/Siri/PCC中继走美区节点（深后缀压过直连集 apple.com/icloud.com 与开发工具 cloudflare.com）
+2, gspe1-ssl.ls.apple.com
+2, guzzoni.apple.com
+2, mask-api.icloud.com
+2, apple-relay.cloudflare.com
+2, apple-relay.fastly.com
+2, api.smoot.apple.com
 
 [Routing]
 # 由小火箭 v30 规则转换，原策略组：日本稳定（手动）
