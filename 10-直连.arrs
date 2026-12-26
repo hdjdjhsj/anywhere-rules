@@ -288,3 +288,5 @@ routing = 1
 2, aito.com
 2, servicewechat.com
 2, tenpay.com
+# 2026-12-26 米家摄像头远程查看：api.mijia.tech 被默认节点带去日本，下载0字节
+2, mijia.tech
