@@ -2238,6 +2238,12 @@ routing = 1
 2, tenpay.com
 # 2026-12-26 米家摄像头远程查看：api.mijia.tech 被默认节点带去日本，下载0字节
 2, mijia.tech
+# 2026-12-27 随申办卡顿：api/cdn/apps.eshimin.com、apps.eshiyun.info 被默认节点带去日本，下载0字节
+2, eshimin.com
+2, eshiyun.info
+# 2026-12-27 红果短剧卡顿：i-hl/is-hl.snssdk.com 被默认节点带去日本，下载0字节（只加具体子域，不放行 snssdk 父域，广告子域拒绝不变）
+2, i-hl.snssdk.com
+2, is-hl.snssdk.com
 
 [Routing]
 # 由小火箭 v30 规则转换，原策略组：REJECT
