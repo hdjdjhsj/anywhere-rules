@@ -2,18 +2,11 @@
 name = 身份-US
 routing = 0
 
-2, colab.research.google.com
-2, gemini.google.com
-2, aistudio.google.com
-2, generativelanguage.googleapis.com
-2, notebooklm.google.com
 2, youtube.com
 2, youtu.be
 2, youtube-nocookie.com
 2, youtubekids.com
 2, yt.be
-2, meet.google.com
-2, l.google.com
 2, google.com
 2, google.cn
 2, googleapis.cn

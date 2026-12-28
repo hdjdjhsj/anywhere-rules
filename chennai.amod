@@ -352,18 +352,11 @@ routing = 0
 name = 身份-US
 routing = 0
 
-2, colab.research.google.com
-2, gemini.google.com
-2, aistudio.google.com
-2, generativelanguage.googleapis.com
-2, notebooklm.google.com
 2, youtube.com
 2, youtu.be
 2, youtube-nocookie.com
 2, youtubekids.com
 2, yt.be
-2, meet.google.com
-2, l.google.com
 2, google.com
 2, google.cn
 2, googleapis.cn
@@ -452,12 +445,10 @@ routing = 0
 name = 身份服务
 routing = 0
 
-2, copilot.microsoft.com
 2, copilot.cloud.microsoft
 2, m365.cloud.microsoft
-2, designer.microsoft.com
-2, create.microsoft.com
 2, bing.com
+# 微软账号与办公服务
 2, microsoft.com
 2, microsoftonline.com
 2, microsoft365.com
@@ -479,6 +470,7 @@ routing = 0
 2, 1drv.ms
 2, windows.com
 2, msauthimages.net
+# 苹果媒体服务（美区）
 2, music.apple.com
 2, tv.apple.com
 2, news.apple.com
@@ -493,7 +485,7 @@ routing = 0
 2, mask-api.icloud.com
 2, apple-relay.cloudflare.com
 2, apple-relay.fastly.com
-2, api.smoot.apple.com
+2, smoot.apple.com
 
 [Routing]
 # 由小火箭 v30 规则转换，原策略组：日本稳定（手动）
@@ -591,7 +583,6 @@ routing = 0
 2, flxvpn.net
 2, netflix.ca
 2, netflix.com.au
-2, netflix.com.edgesuite.net
 2, netflixdnstest0.com
 2, netflixdnstest1.com
 2, netflixdnstest10.com
