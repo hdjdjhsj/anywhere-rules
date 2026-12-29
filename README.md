@@ -8,15 +8,11 @@
 | --- | --- | --- |
 | Chennai 分流规则 | 由 Shadowrocket v30 转换的 11 个分流集（AI/身份/影音/社交/直连/拒绝等） | https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/chennai.amod |
 | Chennai 去广告 | 广告 SDK 域名拒绝 + 各 App 开屏/弹窗 MITM 拦截 | https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/adblock.amod |
-| Chennai 内容净化 | 21 个 App 信息流净化（带货/引流/广告卡片） | https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/purify.amod |
-| Chennai 节点巡检 | 东京/纽约/香港三地出口探针集 | https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/health.amod |
 
 ## 一键添加（深链）
 
 - 分流：`anywhere://add-module?link=https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/chennai.amod`
 - 去广告：`anywhere://add-module?link=https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/adblock.amod`
-- 净化：`anywhere://add-module?link=https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/purify.amod`
-- 巡检：`anywhere://add-module?link=https://raw.githubusercontent.com/hdjdjhsj/anywhere-rules/main/health.amod`
 
 ## 维护原则
 
