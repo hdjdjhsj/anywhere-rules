@@ -299,3 +299,7 @@ routing = 1
 # 2026-12-27 红果短剧漏网：vas.snssdk.com、qznovelvod.com 视频CDN被默认节点带去日本，下载0字节
 2, vas.snssdk.com
 2, qznovelvod.com
+# 2026-12-30 小程序/王者误伤：wxgateway微信网关、aifengkeji小程序后端、腾讯云IP段被默认节点带去日本，下载0字节
+2, wxgateway.com
+2, aifengkeji.com
+0, 43.154.240.0/24
